@@ -26,7 +26,7 @@ A question about *who* founded the community once returned a note about the foun
 
 I used an Account class to keep balance changes separate from the menu. [Eight tests](https://github.com/ahmedayman223/ATM.PROJECT/blob/main/test_atm.py) cover cases including negative deposits, invalid credentials and withdrawals above the available balance.
 
-**Smart Sand Analyzer** · Flutter, Dart, REST APIs
+**[Smart Sand Analyzer](https://github.com/ahmedayman223/soil_analyzer)** · Flutter, Dart, REST APIs
 
 I led a student team building a mobile app that sends photos of sand samples for analysis and shows the results on a phone.
 
