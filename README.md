@@ -1,38 +1,44 @@
-![Ahmed Bakry • AI Engineering and Software Development • Assiut, Egypt • Class of 2028](./header.svg)
+# 💫 About Me
 
-## 👋 About me
+Hi, I'm **Ahmed Bakry** 👋 An IT student at Assiut New Technological University, graduating in 2028.
 
-I'm Ahmed, an IT student at **Assiut New Technological University**. I build tools that help people find answers in Arabic and English. My favorite part is testing where those answers go wrong.
+🔭 I build Python tools for Arabic and English speakers. My latest project, [Ask MENA](https://github.com/ahmedayman223/mlops-mena-assistant), shows the source page behind each answer.  
+🌱 I'm learning machine learning and practicing data structures and algorithms in C++.  
+🤝 I coordinate programming sessions as Head of HR at ICPC Community, NATU.  
+💬 Ask me how I tested the difference between *who founded MLOps MENA* and *when it started*.
 
-- 🔭 **Building** [Ask MENA](https://github.com/ahmedayman223/mlops-mena-assistant), a bilingual assistant that shows the evidence behind each answer.
-- 🌱 **Learning** data structures, algorithms and machine learning.
-- 🧩 **Community** · Head of HR at ICPC Community, NATU · ECPC 2026 qualifier participant.
+## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ahmed-bakry-25a3192b0/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-bakry-25a3192b0/)
 
-## 💻 Tech stack
+# 💻 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,dart,flask,flutter,firebase,sqlite,git,github,vscode&amp;perline=6&amp;theme=dark" width="390" alt="Python, C++, C, Java, Dart, Flask, Flutter, Firebase, SQLite, Git, GitHub and VS Code">
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 🚀 Selected projects
+# 📊 GitHub Stats
 
-**[Ask MENA](https://github.com/ahmedayman223/mlops-mena-assistant)** · Python, Flask, FAISS, multilingual E5
+![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=ahmedayman223&theme=tokyonight&show_icons=true&hide_rank=true)<br/>
+![Contribution streak](https://streak-stats.demolab.com/?user=ahmedayman223&theme=tokyonight&hide_border=false)<br/>
+![Most used languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedayman223&layout=compact&theme=tokyonight)
 
-A question about *who* founded the community once returned a note about the founding year. I separated those two intents and tested both search modes against [28 regression cases](https://github.com/ahmedayman223/mlops-mena-assistant/blob/main/Flask-hybrid.md).
+### 📈 Contribution Activity
 
-**[ATM simulator](https://github.com/ahmedayman223/ATM.PROJECT)** · C++
+![Contribution graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmedayman223&theme=tokyonight)
 
-I used an Account class to keep balance changes separate from the menu. [Eight tests](https://github.com/ahmedayman223/ATM.PROJECT/blob/main/test_atm.py) cover cases including negative deposits, invalid credentials and withdrawals above the available balance.
+## 🚀 Projects
 
-**[Smart Sand Analyzer](https://github.com/ahmedayman223/soil_analyzer)** · Flutter, Dart, REST APIs
+### AI Study Assistant
 
-I led a student team building a mobile app that sends photos of sand samples for analysis and shows the results on a phone.
+**Web 2 · Python · Flask · SQLite** — An Arabic study app where students sign in, practice offline exercises and revisit their own history. Flask handles requests and SQLAlchemy stores each student's activity in SQLite. Nine automated tests cover the app, including access controls and simulated Vertex AI responses. The source is private.
 
-## 📊 GitHub activity
+### [Smart Sand Analyzer](https://github.com/ahmedayman223/soil_analyzer)
 
-<p align="center">
-  <img width="56%" src="https://streak-stats.demolab.com/?user=ahmedayman223&amp;theme=tokyonight&amp;hide_border=true" alt="Ahmed's contribution streak">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedayman223&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Language breakdown of public repositories">
-</p>
+**Flutter · Dart · Firebase** — I led a student team building a mobile app that sends photos of sand samples for analysis and displays predictions alongside robot readings.
+
+### [MLOps MENA Assistant](https://github.com/ahmedayman223/mlops-mena-assistant)
+
+**Python · Flask · FAISS** — Search a 19-page guide in Arabic or English. [28 regression cases](https://github.com/ahmedayman223/mlops-mena-assistant/blob/main/Flask-hybrid.md) check the answers, citations and handling of unrelated questions.
+
+### [ATM Simulator](https://github.com/ahmedayman223/ATM.PROJECT)
+
+**C++ · Python** — An account class handles deposits and withdrawals separately from the menu. [Eight automated scenarios](https://github.com/ahmedayman223/ATM.PROJECT/blob/main/test_atm.py) cover cases including invalid credentials and overdrafts.
